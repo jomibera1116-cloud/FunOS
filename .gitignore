@@ -1,0 +1,22 @@
+/.chroot/
+/.build/
+/.cache/
+/config/binary/
+/config/bootstrap/
+/config/chroot/
+/config/common/
+/config/source/
+/chroot/
+/binary/
+/cache/
+/local/
+/live-image-*.iso
+*.log
+
+# Generated live-build files
+/binary.modified_timestamps
+/chroot.files
+/chroot.packages.*
+/live-image-*
+/inspect/
+config/includes.chroot/boot/grub/Vimix/*.bak
